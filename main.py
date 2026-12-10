@@ -3,8 +3,8 @@ import sys
 
 TEXT = (
     "Agents, because by 2027 an everyday app is judged by how fast it fixes "
-    "itself, and no human team will read a one-star review at 3am and ship the "
-    "fix before breakfast."
+    "itself, and no human team reads a one-star review at 3am and ships the "
+    "fix before the user wakes up."
 )
 
 
